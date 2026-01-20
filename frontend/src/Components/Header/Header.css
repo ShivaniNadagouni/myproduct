@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+.header{
+    height: 34vw;
+    margin: 5px auto;
+    background-image: url('../../assets/main_banner_bg.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: relative;
+}
+.header-components{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items:start; 
+    padding: 5px 10px;
+    max-width: 50%;
+    bottom:30%;
+    left:6vw; 
+    font-family: "DM Serif Display", serif;
+    gap:1.5vw;
+    animation: fadeIn 3s;
+}
+.header-components h2{
+    font-weight: 400;
+    color:black;
+    font-size: max(4.0vw, 22px);
+}
+.header-components p{
+    font-size: 1vw;
+    color:black;  
+}
+button{
+    background-color:white;
+    color:darkcyan;
+    cursor: pointer;
+    border:1px solid grey;
+    font-weight: 600;
+    font-size: max(1vw ,13px);
+    border-radius: 50px;
+    padding: 1vw 2.3vw;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: whitesmoke;
+}
+@media (max-width:1050px){
+    .header{
+        height:38vw;
+    }
+    .header-components{
+        max-width: 55%;
+        gap:16px;
+    }
+}
+@media (max-width:900px){
+    .header{
+        height:42vw;
+    }
+    .header-components{
+        max-width: 65%;
+        bottom: 40%;
+    }
+    .header-components button{
+        font-size: 0.95rem;
+    }
+}
+@media (max-width:750px){
+    .header{
+        height: 50vw;
+    }
+    .header-components{
+        max-width: 70%;
+        bottom: 50%;
+    }
+    .header-components p{
+        display: none;
+    }
+    .header-components button{
+        font-size: 0.9rem;
+    }
+}

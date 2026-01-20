@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+.product-display h2{
+    font-size: max(1vw,24px);
+    font-weight: 600;
+    font-family: "DM Serif Display", serif;
+}
+.product-display-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+    margin-top: 30px;
+    gap:20px;
+    row-gap: 50px;
+}
+  

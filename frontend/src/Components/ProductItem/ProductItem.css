@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+.product-item{
+    width:100%;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gainsboro;
+    transition: 0.3s;
+    animation: fadeIn 3s;
+}
+.product-item-image {
+    border-radius: 15px 15px 0px 0px;
+    position: relative;
+}
+.product-item-image .img{
+   height: 250px;
+   width: 250px;
+}
+.product-item-info{
+    padding: 20px;
+}
+.product-item-rating{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.product-item-rating p{
+    font-family: "DM Serif Display", serif;
+    font-size: 20px;
+}
+.product-item-desc{
+    color:grey;
+    font-family: "DM Serif Display", serif;
+    font-size: 15px;
+}
+.product-item-price{
+    color:tomato;
+    font-size: 20px;
+}
+.product-item-image .add{
+    position: absolute;
+    width: 30px;
+    cursor: pointer;
+    bottom: 1px;
+    right:15px;
+    border-radius: 50%;
+    background-color: gainsboro;
+}
+.item-counter{
+    font-family: "DM Serif Display", serif;
+    position: absolute;
+    bottom: 1px;
+    right: 15px;
+    background-color:gainsboro;
+    padding: 5px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+.item-counter img{
+    width: 30px;
+}
